@@ -1,5 +1,7 @@
 # Claude-Kosten (VS-Code-Erweiterung)
 
+🇬🇧 **English version: [README.en.md](README.en.md)**
+
 Zeigt unten rechts in der VS-Code-Statusleiste, wie viel **Claude Code heute über alle Projekte**
 verbraucht hat, z. B. `~23,40 € / 50 €`, und daneben, ob der Prompt-Cache der letzten Session noch
 warm ist (`Cache 42:10` bzw. `❄ Cache kalt`). Klick → Detailansicht mit 30-Tage-Verlauf, Projekten
@@ -25,7 +27,7 @@ Uni Potsdam mit Tageslimit. Läuft komplett lokal, schickt keine Daten irgendwoh
 
 ### Variante B: mit Git (einfacher für Updates)
 ```
-git clone https://github.com/JonasStrobelt/claude-kosten.git
+git clone https://github.com/JonasStrobelt/claude-tokens.git
 ```
 Dann im Ordner `installieren.cmd` doppelklicken. **Update:** `git pull`, nochmal
 `installieren.cmd`, VS Code neu laden.

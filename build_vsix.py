@@ -4,7 +4,7 @@ import pathlib
 import zipfile
 
 ORDNER = pathlib.Path(__file__).parent
-DATEIEN = ["package.json", "extension.js", "kosten.js", "bericht.js", "README.md"]
+DATEIEN = ["package.json", "extension.js", "kosten.js", "bericht.js", "README.md", "README.en.md"]
 
 # BOM entfernen (VS Code verträgt package.json mit BOM schlecht), dann einlesen
 roh = (ORDNER / "package.json").read_text(encoding="utf-8-sig")
