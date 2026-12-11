@@ -2,7 +2,7 @@
   "name": "claude-kosten",
   "displayName": "Claude-Kosten",
   "description": "Zeigt den Tagesverbrauch von Claude Code (alle Projekte) in Euro in der Statusleiste, mit Abgleich gegen den Uni-Account.",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "publisher": "jonas-local",
   "license": "UNLICENSED",
   "engines": { "vscode": "^1.80.0" },
@@ -21,7 +21,7 @@
     "configuration": {
       "title": "Claude-Kosten",
       "properties": {
-        "claudeKosten.tageslimit": { "type": "number", "default": 50, "description": "Tageslimit in Euro (Uni Potsdam: 50 € pro Person und Tag)." },
+        "claudeKosten.tageslimit": { "type": "number", "default": 10, "description": "Tageslimit in Euro (Uni Potsdam: 10 € pro Person und Tag, seit Dezember 2026; vorher 50 €)." },
         "claudeKosten.warnschwelle": { "type": "number", "default": 0.8, "description": "Ab diesem Anteil des Tageslimits wird die Anzeige gelb (0,8 = 80 %)." },
         "claudeKosten.faktor": { "type": "number", "default": 0, "description": "Euro pro 1 $ Listenpreis. 0 = automatisch aus dem Abgleich mit dem Uni-Account." },
         "claudeKosten.tagesgrenzeUtc": { "type": "boolean", "default": false, "description": "Tag beginnt um 0 Uhr UTC statt um 0 Uhr Ortszeit (falls das Uni-Limit nach UTC zurückgesetzt wird)." },

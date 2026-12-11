@@ -3,7 +3,7 @@
 🇩🇪 **Deutsche Version: [README.md](README.md)**
 
 Shows in the VS Code status bar (bottom right) how much **Claude Code has used today across all
-projects**, e.g. `~23,40 € / 50 €`, and next to it whether the prompt cache of the last session is
+projects**, e.g. `~3,40 € / 10 €`, and next to it whether the prompt cache of the last session is
 still warm (`Cache 42:10` or `❄ Cache kalt` = cold). Click → detail view with a 30-day history,
 projects and cost types. You can also **switch Claude Code's cache duration (5 min / 1 h) with one
 click**, which can save a lot of money with API keys (e.g. via Uni Potsdam).
@@ -27,7 +27,7 @@ a daily limit. Runs entirely locally and sends no data anywhere.
    *If that doesn't work:* in VS Code click the Extensions icon on the left (four squares) →
    `…` at the top right → *Install from VSIX…* → choose `claude-kosten-<version>.vsix`.
 4. Reload VS Code: Command Palette (see below) → `Developer: Reload Window` → Enter.
-   You should now see e.g. `~0,00 € / 50 €` at the bottom right.
+   You should now see e.g. `~0,00 € / 10 €` at the bottom right.
 
 ### Option B: with Git (easier updates)
 ```
@@ -81,7 +81,7 @@ PC, create a separate key for each in the uni account. The uni account then show
 and the calibration matches exactly. The key is in `%USERPROFILE%\.claude\settings.json` under `"env"`.
 
 ### 4. Adjusting the daily limit
-Default is 50 € (Uni Potsdam). To change: `Ctrl+,` → search for "Claude-Kosten". Also there:
+Default is 10 € (Uni Potsdam, since December 2026; previously 50 €). To change: `Ctrl+,` → search for "Claude-Kosten". Also there:
 warning threshold (yellow from 80 %), fixed conversion factor, UTC day boundary, cache indicator on/off.
 
 ---

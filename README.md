@@ -3,7 +3,7 @@
 🇬🇧 **English version: [README.en.md](README.en.md)**
 
 Zeigt unten rechts in der VS-Code-Statusleiste, wie viel **Claude Code heute über alle Projekte**
-verbraucht hat, z. B. `~23,40 € / 50 €`, und daneben, ob der Prompt-Cache der letzten Session noch
+verbraucht hat, z. B. `~3,40 € / 10 €`, und daneben, ob der Prompt-Cache der letzten Session noch
 warm ist (`Cache 42:10` bzw. `❄ Cache kalt`). Klick → Detailansicht mit 30-Tage-Verlauf, Projekten
 und Kostenarten. Außerdem lässt sich die **Cache-Dauer von Claude Code (5 min / 1 h) per Klick**
 einstellen, was bei API-Schlüsseln (z. B. über die Uni Potsdam) viel Geld sparen kann.
@@ -23,7 +23,7 @@ Uni Potsdam mit Tageslimit. Läuft komplett lokal, schickt keine Daten irgendwoh
    *Falls das nicht klappt:* In VS Code links auf das Erweiterungen-Symbol (vier Quadrate) →
    oben rechts `…` → *Install from VSIX…* → die Datei `claude-kosten-<version>.vsix` wählen.
 4. VS Code neu laden: Befehlspalette (siehe unten) → `Developer: Reload Window` → Enter.
-   Unten rechts erscheint jetzt z. B. `~0,00 € / 50 €`.
+   Unten rechts erscheint jetzt z. B. `~0,00 € / 10 €`.
 
 ### Variante B: mit Git (einfacher für Updates)
 ```
@@ -79,7 +79,7 @@ Uni-Account beide getrennt, und der Abgleich passt genau. Der Schlüssel steht i
 `%USERPROFILE%\.claude\settings.json` unter `"env"`.
 
 ### 4. Tageslimit anpassen
-Standard ist 50 € (Uni Potsdam). Ändern: `Strg+,` → nach „Claude-Kosten“ suchen. Dort auch:
+Standard ist 10 € (Uni Potsdam, seit Dezember 2026; vorher 50 €). Ändern: `Strg+,` → nach „Claude-Kosten“ suchen. Dort auch:
 Warnschwelle (gelb ab 80 %), fester Umrechnungsfaktor, Tagesgrenze UTC, Cache-Anzeige an/aus.
 
 ---

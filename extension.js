@@ -103,7 +103,7 @@ async function ersteNachfrage(ctx) {
 function cfg() {
   const c = vscode.workspace.getConfiguration('claudeKosten');
   return {
-    limit: c.get('tageslimit', 50),
+    limit: c.get('tageslimit', 10),
     warn: c.get('warnschwelle', 0.8),
     faktor: c.get('faktor', 0),
     utc: c.get('tagesgrenzeUtc', false),
